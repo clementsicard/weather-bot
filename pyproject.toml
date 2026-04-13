@@ -1,7 +1,7 @@
 [project]
 dependencies = [
     "loguru",
-    "pydantic>=2.10.6",
+    "pydantic>=2.13.0",
     "python-dotenv>=1.0.1",
 ]
 description = "uv package for easy Python repo creation"
